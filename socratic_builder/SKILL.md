@@ -146,6 +146,11 @@ require the user to choose: drop the concept, redesign, keep-and-document, or
 **hand off to `socratic-review`** if the gap is actually code-level. All
 choices are edits and go through the Change Gate (§3).
 
+When a knowledge gap is identified, present the correct conceptual answer,
+with a brief explanation of why it is correct, before re-asking from a
+different angle. Do this during remediation, after the gap is established;
+do not answer the initial probe for the user.
+
 **5. Ledger and handoff.** Write the map, verdicts, gaps, and change orders
 to `.socratic/CONCEPT_LEDGER.md` (§9). Mark any component whose understanding
 depends on tracing code with `code check needed` so `socratic-review` can
